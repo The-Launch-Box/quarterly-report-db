@@ -7,7 +7,7 @@
 @source "../";
 
 @theme {
-  --color-tlb-orange: #ff6600;
+  --color-tlb-orange: #ff6400;
   --color-tlb-dark-orange: #ff3300;
   --color-tlb-black: #000000;
   --color-tlb-charcoal: #1a1a1a;
@@ -205,7 +205,7 @@
   }
 
   ::selection {
-    background: rgba(255, 102, 0, 0.35);
+    background: rgba(255, 100, 0, 0.35);
     color: var(--color-tlb-white);
   }
 }
